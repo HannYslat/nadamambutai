@@ -1,575 +1,182 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Profesional</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Inter & FontAwesome Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#faf5ff',
-                            100: '#f3e8ff',
-                            500: '#a855f7',
-                            600: '#9333ea',
-                            700: '#7e22ce',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Custom scrollbar and animations */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0f172a;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #334155;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #a855f7;
-        }
-        .gradient-text {
-            background: linear-gradient(135deg, #c084fc 0%, #818cf8 50%, #ec4899 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .gradient-bg {
-            background: linear-gradient(135deg, #9333ea 0%, #6366f1 100%);
-        }
-        .gradient-bg-hover:hover {
-            background: linear-gradient(135deg, #7e22ce 0%, #4f46e5 100%);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of [Nama Lengkap], a vocational IT student and software developer enthusiast.">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Alfarizqi | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-purple-600 selection:text-white">
+<body>
+  <div class="scanline" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Go to home"><span class="prompt">~/</span> portfolio<span class="cursor">_</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about" data-i18n="nav_about">about</a>
+      <a href="#experience" data-i18n="nav_experience">experience</a>
+      <a href="#projects" data-i18n="nav_projects">projects</a>
+      <a href="#skills" data-i18n="nav_skills">skills</a>
+      <a href="#contact" data-i18n="nav_contact">contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">ID / EN</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
-    <!-- Header / Navbar -->
-    <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-purple-950/60 transition-all duration-300">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <!-- Logo -->
-                <a href="#hero" class="text-xl font-bold tracking-wider gradient-text">
-                    &lt;NadaPortofolio /&gt;
-                </a>
-
-                <!-- Desktop Navigation -->
-                <nav class="hidden md:flex space-x-8 text-sm font-medium">
-                    <a href="#tentang" class="hover:text-purple-400 transition-colors">Tentang Saya</a>
-                    <a href="#pendidikan" class="hover:text-purple-400 transition-colors">Pendidikan</a>
-                    <a href="#keahlian" class="hover:text-purple-400 transition-colors">Keahlian</a>
-                    <a href="#proyek" class="hover:text-purple-400 transition-colors">Praktik & Proyek</a>
-                    <a href="#organisasi" class="hover:text-purple-400 transition-colors">Organisasi</a>
-                    <a href="#kontak" class="hover:text-purple-400 transition-colors">Kontak</a>
-                </nav>
-
-                <!-- Action Button -->
-                <div class="hidden md:flex items-center">
-                    <a href="#kontak" class="gradient-bg text-white px-4 py-2 rounded-lg text-sm font-semibold hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-lg shadow-purple-600/25">
-                        Hubungi Saya
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-button" class="text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Menu">
-                        <i class="fa-solid fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero_status">SYSTEM ONLINE · OPEN TO LEARNING</span></p>
+        <p class="terminal-line"><span class="muted">guest@portfolio</span>:<span class="accent">~</span>$ whoami</p>
+        <h1>Alfarizqi<br><span class="accent">Himam Harakan</span></h1>
+        <p class="hero-role" data-i18n="hero_role">Siswa TKJ · Tech Enthusiast · Aspiring Software Developer</p>
+        <p class="hero-description" data-i18n="hero_desc">Tertarik memahami cara kerja sistem, membangun perangkat lunak, dan mengeksplorasi teknologi open-source.</p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects"><span data-i18n="hero_cta">Jelajahi proyek</span> <span>↗</span></a>
+          <a class="button secondary" href="#contact" data-i18n="hero_contact">Hubungi saya</a>
         </div>
-
-        <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-purple-900/50 px-4 pt-2 pb-4 space-y-3">
-            <a href="#tentang" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Tentang Saya</a>
-            <a href="#pendidikan" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Pendidikan</a>
-            <a href="#keahlian" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Keahlian</a>
-            <a href="#proyek" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Praktik & Proyek</a>
-            <a href="#organisasi" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Organisasi</a>
-            <a href="#kontak" class="block text-slate-300 hover:text-purple-400 font-medium py-1">Kontak</a>
+        <div class="hero-meta">
+          <span><span class="meta-key">location</span> Indonesia</span>
+          <span><span class="meta-key">focus</span> Linux / Rust / Open Source</span>
         </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div class="space-y-6 text-center md:text-left">
-                <div class="inline-block px-3.5 py-1.5 bg-purple-950/80 text-purple-300 rounded-full text-xs font-semibold uppercase tracking-wider border border-purple-700/40">
-                    Selamat Datang di Portofolio Saya
-                </div>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
-                    Halo, Saya <br/>
-                    <span class="gradient-text">Nada Awalliya Melati</span>
-                </h1>
-                <p class="text-slate-400 text-lg sm:text-xl max-w-lg mx-auto md:mx-0 leading-relaxed">
-                    Siswi <span class="text-slate-200 font-semibold">Teknik Komputer & Jaringan (TKJ)</span> SMK Ma'arif NU Tirto yang berminat tinggi di bidang TI & Jaringan Komputer.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
-                    <a href="#proyek" class="w-full sm:w-auto text-center gradient-bg text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-purple-600/30 hover:opacity-90 transition-all transform hover:-translate-y-0.5">
-                        Lihat Praktik & Proyek <i class="fa-solid fa-arrow-right ml-2"></i>
-                    </a>
-                    <a href="#kontak" class="w-full sm:w-auto text-center bg-slate-900 border border-purple-900/50 text-slate-200 hover:bg-purple-950/50 px-6 py-3 rounded-xl font-medium transition-all">
-                        Kontak Saya
-                    </a>
-                </div>
-                <!-- Highlight Prestasi -->
-                <div class="pt-2">
-                    <div class="inline-flex items-center space-x-2.5 bg-purple-900/30 border border-purple-500/30 text-purple-200 text-xs sm:text-sm px-4 py-2.5 rounded-xl backdrop-blur-sm">
-                        <i class="fa-solid fa-trophy text-amber-400 text-base"></i>
-                        <span>Peringkat 2 Nilai Tertinggi Program TOEIC di SMK Ma'arif NU Tirto</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Avatar / Illustration -->
-            <div class="flex justify-center">
-                <div class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full p-2 bg-gradient-to-tr from-purple-600 via-indigo-500 to-pink-500 shadow-2xl shadow-purple-600/30">
-                    <img 
-                        src="https://placehold.co/400x400/1e1b4b/c084fc?text=Nada+Awalliya" 
-                        alt="Nada Awalliya Melati" 
-                        class="w-full h-full object-cover rounded-full bg-slate-900"
-                        onerror="this.src='https://via.placeholder.com/400'"
-                    />
-                    <!-- Floating Badge -->
-                    <div class="absolute -bottom-2 -right-2 bg-slate-900 border border-purple-800/60 p-3 rounded-xl shadow-lg flex items-center space-x-3">
-                        <div class="w-3 h-3 bg-purple-500 rounded-full animate-pulse"></div>
-                        <span class="text-xs font-semibold text-purple-200">TKJ Student</span>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="terminal-window hero-terminal">
+        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>profile.sh</span><span class="window-right">bash</span></div>
+        <div class="terminal-body">
+          <p><span class="green">#!/usr/bin/env bash</span></p>
+          <p class="muted"># A short introduction</p>
+          <p><span class="purple">name</span>=<span class="orange">"Alfarizqi Himam Harakan"</span></p>
+          <p><span class="purple">education</span>=<span class="orange">"Vocational High School · TKJ"</span></p>
+          <p><span class="purple">interests</span>=(Linux Rust Security OpenSource)</p>
+          <p class="output">Building things, understanding systems.</p>
+          <p class="prompt-line">guest@portfolio:~$ <span class="cursor">▋</span></p>
         </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>↓</span> <span data-i18n="scroll">SCROLL TO EXPLORE</span></a>
     </section>
 
-    <!-- About Section -->
-    <section id="tentang" class="py-20 bg-slate-900/60 border-y border-purple-950/40">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Tentang Saya</h2>
-                <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-            </div>
-
-            <div class="bg-slate-900/90 border border-purple-900/40 p-6 sm:p-8 rounded-2xl mb-12 max-w-4xl mx-auto shadow-xl">
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed text-center">
-                    Saya merupakan siswi SMK Ma'arif NU Tirto jurusan Teknik Komputer dan Jaringan (TKJ) yang memiliki minat di bidang teknologi informasi dan jaringan komputer. Saya memiliki pengalaman praktik dalam pembuatan website, pemasangan dan konfigurasi Wi-Fi, serta pemasaran layanan internet. Saya adalah pribadi yang bertanggung jawab, disiplin, mampu bekerja sama dalam tim, dan memiliki kemauan tinggi untuk terus belajar serta mengembangkan keterampilan.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-slate-900 border border-purple-900/30 p-6 rounded-2xl hover:border-purple-600/50 transition-all hover:-translate-y-1">
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-network-wired"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-purple-100">Jaringan & Wi-Fi</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Pengalaman praktik dalam instalasi, konfigurasi Wi-Fi & router, serta pemahaman penyambungan kabel fiber optik & kabel jaringan.
-                    </p>
-                </div>
-
-                <div class="bg-slate-900 border border-purple-900/30 p-6 rounded-2xl hover:border-purple-600/50 transition-all hover:-translate-y-1">
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-purple-100">Web Development</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Mampu membuat dan merancang struktur website sederhana menggunakan dasar-dasar HTML dan CSS.
-                    </p>
-                </div>
-
-                <div class="bg-slate-900 border border-purple-900/30 p-6 rounded-2xl hover:border-purple-600/50 transition-all hover:-translate-y-1">
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-users"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-2 text-purple-100">Organisasi & Kepemimpinan</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Memiliki jiwa kepemimpinan, komunikasi yang baik, serta pengalaman menjadi Wakil Ketua PMR & Utusan FORPIS Pekalongan.
-                    </p>
-                </div>
-            </div>
+    <section class="section content-section" id="about">
+      <div class="section-heading"><span class="section-index">01</span><div><p class="eyebrow" data-i18n="about_eyebrow">INTRODUCTION</p><h2 data-i18n="about_title">Tentang saya<span class="accent">.</span></h2></div></div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n="about_p1">Saya adalah siswa kelas XII jurusan Teknik Komputer dan Jaringan (TKJ) yang memiliki ketertarikan besar pada teknologi, sistem operasi, dan pengembangan perangkat lunak.</p>
+          <p data-i18n="about_p2">Saya senang mempelajari sesuatu dengan membongkar cara kerjanya, memahami akar masalah, lalu mencoba membangun solusi sendiri. Linux dan open-source menjadi bagian penting dari proses belajar saya.</p>
+          <p data-i18n="about_p3">Saat mengembangkan proyek, saya banyak menggunakan Rust karena kombinasi performa, efisiensi, dan keamanan memori yang ditawarkannya.</p>
         </div>
+        <div class="info-card">
+          <p class="card-label">[ user_info ]</p>
+          <div class="info-row"><span data-i18n="info_name">Nama</span><strong>Alfarizqi Himam Harakan</strong></div>
+          <div class="info-row"><span data-i18n="info_education">Pendidikan</span><strong>SMK · XII TKJ</strong></div>
+          <div class="info-row"><span data-i18n="info_location">Lokasi</span><strong>Indonesia</strong></div>
+          <div class="info-row"><span data-i18n="info_status">Status</span><strong class="green-text" data-i18n="info_status_value">Terus belajar</strong></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="pendidikan" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Riwayat Pendidikan</h2>
-            <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="bg-slate-900 border border-purple-900/40 p-6 rounded-2xl shadow-lg flex items-start space-x-4 hover:border-purple-600/40 transition-all">
-                <div class="w-12 h-12 bg-purple-950/80 text-purple-300 rounded-xl flex items-center justify-center text-xl shrink-0 border border-purple-800/50">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-semibold text-purple-400">2024 - 2027</span>
-                    <h3 class="text-lg font-bold text-white mt-1">SMK Ma'arif NU Tirto</h3>
-                    <p class="text-sm text-slate-300">Teknik Komputer dan Jaringan (TKJ)</p>
-                </div>
-            </div>
-
-            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow flex items-start space-x-4 hover:border-purple-900/40 transition-all">
-                <div class="w-12 h-12 bg-slate-800 text-slate-400 rounded-xl flex items-center justify-center text-xl shrink-0 border border-slate-700">
-                    <i class="fa-solid fa-school"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-semibold text-emerald-400">Lulus</span>
-                    <h3 class="text-lg font-bold text-white mt-1">MTs Salafiyah NU Karanganyar</h3>
-                    <p class="text-sm text-slate-300">Pendidikan Menengah Pertama</p>
-                </div>
-            </div>
-        </div>
+    <section class="section content-section" id="experience">
+      <div class="section-heading"><span class="section-index">02</span><div><p class="eyebrow" data-i18n="experience_eyebrow">BACKGROUND</p><h2 data-i18n="experience_title">Pendidikan & pengalaman<span class="accent">.</span></h2></div></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">CURRENT</div>
+          <div class="timeline-content"><h3 data-i18n="school_title">Sekolah Menengah Kejuruan</h3><p class="subheading">Teknik Komputer dan Jaringan (TKJ)</p><p data-i18n="school_desc">Mempelajari dasar komputer, jaringan, sistem operasi, dan administrasi perangkat.</p></div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">PKL</div>
+          <div class="timeline-content"><h3>Institut Widya Pratama</h3><p class="subheading" data-i18n="internship_sub">Praktik Kerja Lapangan</p><p data-i18n="internship_desc">Mengembangkan Assetra, aplikasi manajemen aset laboratorium berbasis Rust, Dioxus, dan SQLite. Fitur utamanya mencakup pengelolaan data aset dan ringkasan analitik.</p></div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">COMMUNITY</div>
+          <div class="timeline-content"><h3 data-i18n="community_title">Komunitas & kegiatan</h3><p class="subheading">Linux · Developer · Cybersecurity</p><p data-i18n="community_desc">Belajar mandiri melalui eksplorasi Linux, pengembangan perangkat lunak, dan komunitas teknologi. Pengalaman kegiatan sekolah: PKS, Web Design, dan Hizbul Wathan.</p></div>
+        </article>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="keahlian" class="py-20 bg-slate-900/60 border-y border-purple-950/40">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Keahlian & Keterampilan</h2>
-                <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Technical Skills -->
-                <div class="bg-slate-900 border border-purple-900/30 p-6 rounded-2xl shadow-xl">
-                    <h3 class="text-xl font-bold text-purple-300 mb-6 flex items-center">
-                        <i class="fa-solid fa-laptop-code mr-3 text-purple-400"></i> Keterampilan Teknikal (TKJ)
-                    </h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-wifi text-2xl text-purple-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Wi-Fi & Router</h4>
-                                <span class="text-xs text-slate-400">Instalasi & Konfigurasi</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-cable-car text-2xl text-indigo-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Fiber Optik & Jaringan</h4>
-                                <span class="text-xs text-slate-400">Penyambungan Kabel</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-brands fa-html5 text-2xl text-pink-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">HTML & CSS</h4>
-                                <span class="text-xs text-slate-400">Pembuatan Website</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-desktop text-2xl text-violet-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Perakitan PC</h4>
-                                <span class="text-xs text-slate-400">Hardware Komputer</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Personal Skills -->
-                <div class="bg-slate-900 border border-purple-900/30 p-6 rounded-2xl shadow-xl">
-                    <h3 class="text-xl font-bold text-purple-300 mb-6 flex items-center">
-                        <i class="fa-solid fa-user-check mr-3 text-purple-400"></i> Keterampilan Personal
-                    </h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-comments text-2xl text-purple-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Komunikasi</h4>
-                                <span class="text-xs text-slate-400">& Kerja Sama Tim</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-clock text-2xl text-pink-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Disiplin</h4>
-                                <span class="text-xs text-slate-400">& Tanggung Jawab</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-brain text-2xl text-fuchsia-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Teliti & Cepat Belajar</h4>
-                                <span class="text-xs text-slate-400">Pengembangan Diri</span>
-                            </div>
-                        </div>
-
-                        <div class="bg-slate-950/60 border border-purple-900/30 rounded-xl p-4 flex items-center space-x-3">
-                            <i class="fa-solid fa-arrows-rotate text-2xl text-indigo-400"></i>
-                            <div>
-                                <h4 class="font-semibold text-sm">Mampu Beradaptasi</h4>
-                                <span class="text-xs text-slate-400">Fleksibel dalam Kerja</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section content-section" id="interests">
+      <div class="section-heading"><span class="section-index">03</span><div><p class="eyebrow" data-i18n="interests_eyebrow">WHAT I EXPLORE</p><h2 data-i18n="interests_title">Minat & fokus<span class="accent">.</span></h2></div></div>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="interest-icon">⌘</span><h3>Linux & Open Source</h3><p data-i18n="interest_linux">Eksplorasi Linux, lingkungan desktop, command line, dan ekosistem perangkat lunak terbuka.</p></article>
+        <article class="interest-card"><span class="interest-icon">🦀</span><h3>Rust Development</h3><p data-i18n="interest_rust">Membangun aplikasi sistem dan perangkat lunak yang efisien dengan Rust.</p></article>
+        <article class="interest-card"><span class="interest-icon">⌁</span><h3>Cybersecurity</h3><p data-i18n="interest_security">Tertarik pada keamanan sistem, OSINT yang bertanggung jawab, dan pendekatan Purple Team.</p></article>
+        <article class="interest-card"><span class="interest-icon">▤</span><h3>System Design</h3><p data-i18n="interest_system">Memahami arsitektur sistem, manajemen layanan, terminal, dan konsep sistem operasi.</p></article>
+      </div>
     </section>
 
-    <!-- Academic Projects & Practice Section -->
-    <section id="proyek" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Proyek Akademik & Praktik Sekolah</h2>
-            <p class="text-slate-400 mt-2">Praktik Keahlian Teknik Komputer & Jaringan di SMK Ma'arif NU Tirto</p>
-            <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <!-- Card 1 -->
-            <div class="bg-slate-900 border border-purple-900/30 rounded-2xl p-6 hover:border-purple-500/60 transition-all flex flex-col justify-between hover:-translate-y-1">
-                <div>
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Pembuatan Website Sederhana</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Membuat dan mengembangkan tampilan struktur website menggunakan dasar-dasar sintaks HTML dan CSS.
-                    </p>
-                </div>
-                <div class="flex space-x-2 pt-4 border-t border-purple-900/30">
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">HTML5</span>
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">CSS3</span>
-                </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="bg-slate-900 border border-purple-900/30 rounded-2xl p-6 hover:border-purple-500/60 transition-all flex flex-col justify-between hover:-translate-y-1">
-                <div>
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-wifi"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Instalasi & Konfigurasi Wi-Fi</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Melakukan praktik langsung dalam pemasangan, penyetelan, serta konfigurasi router dan jaringan Wi-Fi.
-                    </p>
-                </div>
-                <div class="flex space-x-2 pt-4 border-t border-purple-900/30">
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Router</span>
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Wi-Fi Config</span>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="bg-slate-900 border border-purple-900/30 rounded-2xl p-6 hover:border-purple-500/60 transition-all flex flex-col justify-between hover:-translate-y-1">
-                <div>
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-plug"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Penyambungan Kabel Fiber Optik & Jaringan</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Mempelajari pengenalan fisik kabel jaringan serta teknik penyambungan kabel fiber optik secara presisi.
-                    </p>
-                </div>
-                <div class="flex space-x-2 pt-4 border-t border-purple-900/30">
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Fiber Optic</span>
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Kabel LAN</span>
-                </div>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="bg-slate-900 border border-purple-900/30 rounded-2xl p-6 hover:border-purple-500/60 transition-all flex flex-col justify-between hover:-translate-y-1">
-                <div>
-                    <div class="w-12 h-12 bg-purple-950/80 text-purple-400 rounded-xl flex items-center justify-center text-xl mb-4 border border-purple-800/50">
-                        <i class="fa-solid fa-bullhorn"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Pemasaran Layanan Internet</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
-                        Praktik langsung dalam komunikasi publik dan pemasaran penawaran paket layanan internet kepada calon pengguna.
-                    </p>
-                </div>
-                <div class="flex space-x-2 pt-4 border-t border-purple-900/30">
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Pemasaran</span>
-                    <span class="text-xs bg-purple-950/80 text-purple-300 px-3 py-1 rounded-full border border-purple-800/40">Komunikasi</span>
-                </div>
-            </div>
-        </div>
+    <section class="section content-section" id="projects">
+      <div class="section-heading"><span class="section-index">04</span><div><p class="eyebrow" data-i18n="projects_eyebrow">SELECTED WORK</p><h2 data-i18n="projects_title">Proyek pilihan<span class="accent">.</span></h2></div></div>
+      <p class="section-intro" data-i18n="projects_intro">Beberapa eksperimen dan proyek pengembangan yang sedang atau pernah saya kerjakan.</p>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-type">SHELL / RUST</span><span class="project-number">01</span></div>
+          <h3>Crush</h3><p data-i18n="project_crush">Shell command-line berbasis Rust yang dirancang ringan, cepat, dan modern sebagai eksplorasi alternatif shell sehari-hari.</p>
+          <div class="tags"><span>Rust</span><span>CLI</span><span>Linux</span></div>
+          <a href="https://github.com/alfarizqi-test/crush" target="_blank" rel="noopener noreferrer" class="project-link">GitHub repository ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">TERMINAL / WAYLAND</span><span class="project-number">02</span></div>
+          <h3>Cupid</h3><p data-i18n="project_cupid">Eksperimen terminal emulator native Wayland berbasis Rust dengan fokus pada startup cepat dan penggunaan memori rendah.</p>
+          <div class="tags"><span>Rust</span><span>Wayland</span><span>OpenGL ES</span></div>
+          <span class="project-state" data-i18n="state_experiment">Eksperimen aktif</span>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">Runtime / JavaSript</span><span class="project-number">03</span></div>
+          <h3>Eros</h3><p data-i18n="project_eros">JavaScript runtime berbasis Rust dengan fokus pada eksekusi ringan, startup cepat, dan arsitektur modular.</p>
+          <div class="tags"><span>Rust</span><span>JavaScript</span><span>Runtime</span></div>
+          <span class="project-state" data-i18n="state_concept">Eksperimen Aktif</span>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">SERVICE MANAGER</span><span class="project-number">04</span></div>
+          <h3>Honey</h3><p data-i18n="project_honey">Rencana service manager berbasis Rust sebagai eksplorasi pengelolaan layanan sistem.</p>
+          <div class="tags"><span>Rust</span><span>Linux</span><span>System</span></div>
+          <span class="project-state" data-i18n="state_planned">Direncanakan</span>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">OS CONCEPT</span><span class="project-number">05</span></div>
+          <h3>Aphrodite</h3><p data-i18n="project_aphrodite">Konsep sistem operasi berbasis Rust dengan gagasan init system dan mekanisme rollback.</p>
+          <div class="tags"><span>Rust</span><span>OS Design</span><span>Research</span></div>
+          <span class="project-state" data-i18n="state_concept">Pengembangan konsep</span>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">WEB APP / PKL</span><span class="project-number">06</span></div>
+          <h3>Assetra</h3><p data-i18n="project_assetra">Aplikasi manajemen aset laboratorium untuk pencatatan data aset dan penyajian ringkasan analitik.</p>
+          <div class="tags"><span>Rust</span><span>Dioxus</span><span>SQLite</span></div>
+          <span class="project-state" data-i18n="state_completed">Proyek PKL</span>
+        </article>
+      </div>
     </section>
 
-    <!-- Organization Experience Section -->
-    <section id="organisasi" class="py-20 bg-slate-900/60 border-y border-purple-950/40">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Pengalaman Organisasi</h2>
-                <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-            </div>
-
-            <div class="bg-slate-900 border border-purple-900/40 rounded-2xl p-6 sm:p-8 shadow-xl">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-purple-900/40 pb-4 mb-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-white">Wakil Ketua PMR (Palang Merah Remaja)</h3>
-                        <p class="text-purple-400 font-medium text-sm">PMR MTs Salafiyah NU Karanganyar Tirto</p>
-                    </div>
-                </div>
-
-                <ul class="space-y-3 text-slate-300 text-sm leading-relaxed mb-6">
-                    <li class="flex items-start">
-                        <i class="fa-solid fa-circle-check text-purple-400 mt-1 mr-3 shrink-0"></i>
-                        <span>Membantu mengoordinasikan anggota dan menjaga kelancaran seluruh kegiatan PMR.</span>
-                    </li>
-                    <li class="flex items-start">
-                        <i class="fa-solid fa-circle-check text-purple-400 mt-1 mr-3 shrink-0"></i>
-                        <span>Berkomunikasi dan bekerja sama secara aktif dengan anggota untuk mendukung kelancaran kegiatan.</span>
-                    </li>
-                    <li class="flex items-start">
-                        <i class="fa-solid fa-circle-check text-purple-400 mt-1 mr-3 shrink-0"></i>
-                        <span>Mengembangkan kemampuan kepemimpinan, kedisiplinan, serta rasa tanggung jawab yang tinggi.</span>
-                    </li>
-                </ul>
-
-                <div class="bg-purple-950/60 border border-purple-700/40 p-4 rounded-xl flex items-start space-x-3">
-                    <i class="fa-solid fa-award text-purple-300 text-xl shrink-0 mt-0.5"></i>
-                    <p class="text-xs sm:text-sm text-purple-200">
-                        <strong>Pencapaian Resmi:</strong> Terpilih sebagai utusan resmi dari sekolah untuk mengikuti Pelatihan Pembentukan dan Konferensi FORPIS tingkat Kabupaten Pekalongan.
-                    </p>
-                </div>
-            </div>
-        </div>
+    <section class="section content-section" id="skills">
+      <div class="section-heading"><span class="section-index">05</span><div><p class="eyebrow" data-i18n="skills_eyebrow">TOOLKIT</p><h2 data-i18n="skills_title">Keahlian & teknologi<span class="accent">.</span></h2></div></div>
+      <div class="skills-layout">
+        <div><h3 class="small-heading" data-i18n="skills_languages">Bahasa & pengembangan</h3><div class="skill-list"><span>Rust</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div></div>
+        <div><h3 class="small-heading" data-i18n="skills_environment">Sistem & lingkungan</h3><div class="skill-list"><span>Arch Linux</span><span>Git</span><span>SQLite</span><span>Dioxus</span><span>Wayland</span><span>Networking</span></div></div>
+      </div>
+      <p class="note" data-i18n="skills_note">Catatan: daftar ini menggambarkan teknologi yang pernah dipelajari atau digunakan dalam proyek, bukan klaim tingkat kemahiran profesional.</p>
     </section>
 
-    <!-- Contact Section -->
-    <section id="kontak" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Hubungi Saya</h2>
-            <p class="text-slate-400 mt-2">Tertarik untuk berdiskusi, bekerja sama, atau ada pertanyaan? Silakan kirim pesan!</p>
-            <div class="w-16 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
+    <section class="section content-section contact-section" id="contact">
+      <div class="section-heading"><span class="section-index">06</span><div><p class="eyebrow" data-i18n="contact_eyebrow">GET IN TOUCH</p><h2 data-i18n="contact_title">Mari terhubung<span class="accent">.</span></h2></div></div>
+      <div class="contact-terminal">
+        <p><span class="green">guest@portfolio</span>:<span class="accent">~</span>$ <span data-i18n="contact_command">./connect.sh</span></p>
+        <p class="contact-message" data-i18n="contact_desc">Terbuka untuk diskusi teknologi, kolaborasi proyek, dan berbagi pengetahuan.</p>
+        <div class="contact-links">
+          <a href="https://github.com/alfarizqi-test" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:alfarizqi.stura@gmail.com">Email ↗</a>
         </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <!-- Info Contact -->
-            <div class="space-y-6">
-                <div class="flex items-start space-x-4">
-                    <div class="w-12 h-12 bg-slate-900 border border-purple-900/40 text-purple-400 rounded-xl flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-envelope"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-semibold text-slate-300">Email</h4>
-                        <p class="text-white font-medium break-all">melaciyynada@gmail.com</p>
-                    </div>
-                </div>
-
-                <div class="flex items-start space-x-4">
-                    <div class="w-12 h-12 bg-slate-900 border border-purple-900/40 text-purple-400 rounded-xl flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-phone"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-semibold text-slate-300">No. HP / WhatsApp</h4>
-                        <p class="text-white font-medium">085601736126</p>
-                    </div>
-                </div>
-
-                <div class="flex items-start space-x-4">
-                    <div class="w-12 h-12 bg-slate-900 border border-purple-900/40 text-purple-400 rounded-xl flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-location-dot"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-semibold text-slate-300">Alamat</h4>
-                        <p class="text-white font-medium">Pekalongan, Jawa Tengah</p>
-                    </div>
-                </div>
-
-                <div class="flex items-start space-x-4">
-                    <div class="w-12 h-12 bg-slate-900 border border-purple-900/40 text-purple-400 rounded-xl flex items-center justify-center text-xl shrink-0">
-                        <i class="fa-solid fa-school"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-sm font-semibold text-slate-300">Sekolah</h4>
-                        <p class="text-white font-medium">SMK Ma'arif NU Tirto</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Form Contact -->
-            <div class="lg:col-span-2 bg-slate-900 border border-purple-900/40 rounded-2xl p-6 sm:p-8 shadow-xl">
-                <!-- Message Toast (Hidden by default) -->
-                <div id="toast-success" class="hidden mb-6 bg-purple-950 border border-purple-700 text-purple-200 px-4 py-3 rounded-xl text-sm flex items-center justify-between">
-                    <span><i class="fa-solid fa-circle-check mr-2 text-purple-400"></i> Pesan Anda berhasil dikirim! Saya akan segera membalas.</span>
-                    <button onclick="this.parentElement.classList.add('hidden')" class="text-purple-400 hover:text-purple-200"><i class="fa-solid fa-xmark"></i></button>
-                </div>
-
-                <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Nama Lengkap</label>
-                            <input type="text" required class="w-full bg-slate-950 border border-purple-900/40 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-purple-500 transition-colors text-sm" placeholder="Nama Anda">
-                        </div>
-                        <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-1">Email</label>
-                            <input type="email" required class="w-full bg-slate-950 border border-purple-900/40 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-purple-500 transition-colors text-sm" placeholder="email@domain.com">
-                        </div>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-slate-300 mb-1">Subjek</label>
-                        <input type="text" required class="w-full bg-slate-950 border border-purple-900/40 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-purple-500 transition-colors text-sm" placeholder="Judul pesan Anda">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-slate-300 mb-1">Pesan</label>
-                        <textarea rows="4" required class="w-full bg-slate-950 border border-purple-900/40 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-purple-500 transition-colors text-sm" placeholder="Tuliskan pesan Anda di sini..."></textarea>
-                    </div>
-                    <button type="submit" class="w-full gradient-bg text-white font-medium py-3 rounded-xl shadow-lg shadow-purple-600/25 hover:opacity-90 transition-all">
-                        Kirim Pesan <i class="fa-solid fa-paper-plane ml-2 text-xs"></i>
-                    </button>
-                </form>
-            </div>
-        </div>
+        <p class="muted small" data-i18n="contact_edit">Terima Kasih.</p>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="border-t border-purple-950/60 py-8 bg-slate-950 text-center text-slate-500 text-sm">
-        <div class="max-w-6xl mx-auto px-4">
-            <p>&copy; 2026 Nada Awalliya Melati. Portofolio SMK Ma'arif NU Tirto (TKJ).</p>
-        </div>
-    </footer>
-
-    <!-- Interactive JavaScript -->
-    <script>
-        // Toggle Mobile Menu
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        // Handle Contact Form Submit without page refresh
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const toast = document.getElementById('toast-success');
-            toast.classList.remove('hidden');
-            document.getElementById('contact-form').reset();
-            
-            // Scroll toast into view smoothly
-            toast.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-    </script>
+  <footer class="footer">
+    <span>© <span id="year"></span> Alfarizqi Himam Harakan</span>
+    <span data-i18n="footer_text">Dibuat dengan HTML, CSS, dan JavaScript.</span>
+    <a href="#home">back_to_top ↑</a>
+  </footer>
 </body>
 </html>
