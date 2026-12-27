@@ -1,182 +1,275 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of [Nama Lengkap], a vocational IT student and software developer enthusiast.">
-  <meta name="theme-color" content="#0b0d12">
-  <title>Alfarizqi | Personal Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Dwi Nawang Wulan (Nalan)</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="scanline" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Go to home"><span class="prompt">~/</span> portfolio<span class="cursor">_</span></a>
-    <nav class="nav" id="nav">
-      <a href="#about" data-i18n="nav_about">about</a>
-      <a href="#experience" data-i18n="nav_experience">experience</a>
-      <a href="#projects" data-i18n="nav_projects">projects</a>
-      <a href="#skills" data-i18n="nav_skills">skills</a>
-      <a href="#contact" data-i18n="nav_contact">contact</a>
-    </nav>
-    <div class="top-actions">
-      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">ID / EN</button>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand" data-i18n="brand">Dwi Nawang<span>.</span></a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul id="navMenu">
+          <li><a href="#about" data-i18n="nav_about">Tentang</a></li>
+          <li><a href="#education" data-i18n="nav_education">Pendidikan</a></li>
+          <li><a href="#hobbies" data-i18n="nav_hobbies">Hobi dan Minat</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Ganti Bahasa">EN</button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Buka Menu">☰</button>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero_status">SYSTEM ONLINE · OPEN TO LEARNING</span></p>
-        <p class="terminal-line"><span class="muted">guest@portfolio</span>:<span class="accent">~</span>$ whoami</p>
-        <h1>Alfarizqi<br><span class="accent">Himam Harakan</span></h1>
-        <p class="hero-role" data-i18n="hero_role">Siswa TKJ · Tech Enthusiast · Aspiring Software Developer</p>
-        <p class="hero-description" data-i18n="hero_desc">Tertarik memahami cara kerja sistem, membangun perangkat lunak, dan mengeksplorasi teknologi open-source.</p>
-        <div class="hero-buttons">
-          <a class="button primary" href="#projects"><span data-i18n="hero_cta">Jelajahi proyek</span> <span>↗</span></a>
-          <a class="button secondary" href="#contact" data-i18n="hero_contact">Hubungi saya</a>
-        </div>
-        <div class="hero-meta">
-          <span><span class="meta-key">location</span> Indonesia</span>
-          <span><span class="meta-key">focus</span> Linux / Rust / Open Source</span>
-        </div>
-      </div>
-      <div class="terminal-window hero-terminal">
-        <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>profile.sh</span><span class="window-right">bash</span></div>
-        <div class="terminal-body">
-          <p><span class="green">#!/usr/bin/env bash</span></p>
-          <p class="muted"># A short introduction</p>
-          <p><span class="purple">name</span>=<span class="orange">"Alfarizqi Himam Harakan"</span></p>
-          <p><span class="purple">education</span>=<span class="orange">"Vocational High School · TKJ"</span></p>
-          <p><span class="purple">interests</span>=(Linux Rust Security OpenSource)</p>
-          <p class="output">Building things, understanding systems.</p>
-          <p class="prompt-line">guest@portfolio:~$ <span class="cursor">▋</span></p>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#about"><span>↓</span> <span data-i18n="scroll">SCROLL TO EXPLORE</span></a>
-    </section>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="badge-pill" data-i18n="badge">Siswa SMK Ma'arif NU Tirto • Kelas XII TKJ</div>
+            <h1 data-i18n="hero_title">Halo, saya <em>Dwi Nawang Wulan</em> (Nalan).</h1>
+            <p class="hero-lead" data-i18n="hero_lead">
+              Siswa kelas XII jurusan Teknik Komputer dan Jaringan (TKJ) di SMK Ma'arif NU Tirto yang gemar mengeksplorasi teknologi, jaringan, dan pengembangan web sederhana dengan pendekatan yang rapi dan hangat.
+            </p>
+            <div class="cta-group">
+              <a href="#contact" class="btn btn-primary" data-i18n="cta_contact">Hubungi Saya</a>
+              <a href="#about" class="btn btn-secondary" data-i18n="cta_about">Lihat Biodata</a>
+            </div>
+          </div>
 
-    <section class="section content-section" id="about">
-      <div class="section-heading"><span class="section-index">01</span><div><p class="eyebrow" data-i18n="about_eyebrow">INTRODUCTION</p><h2 data-i18n="about_title">Tentang saya<span class="accent">.</span></h2></div></div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p data-i18n="about_p1">Saya adalah siswa kelas XII jurusan Teknik Komputer dan Jaringan (TKJ) yang memiliki ketertarikan besar pada teknologi, sistem operasi, dan pengembangan perangkat lunak.</p>
-          <p data-i18n="about_p2">Saya senang mempelajari sesuatu dengan membongkar cara kerjanya, memahami akar masalah, lalu mencoba membangun solusi sendiri. Linux dan open-source menjadi bagian penting dari proses belajar saya.</p>
-          <p data-i18n="about_p3">Saat mengembangkan proyek, saya banyak menggunakan Rust karena kombinasi performa, efisiensi, dan keamanan memori yang ditawarkannya.</p>
+          <aside class="motto-card" aria-label="Profil dan Prinsip Belajar">
+            <div class="motto-decor-dots" aria-hidden="true"></div>
+            <div class="motto-decor-line" aria-hidden="true"></div>
+            <div class="motto-meta-tag" data-i18n="motto_label">Profil dan Prinsip Belajar</div>
+            <div class="motto-identity">
+              <h2 data-i18n="motto_name">Dwi Nawang Wulan (Nalan)</h2>
+              <p data-i18n="motto_role">XII TKJ • SMK Ma'arif NU Tirto</p>
+            </div>
+            <blockquote class="motto-quote" data-i18n="motto_quote">
+              “Terus belajar, tetap rendah hati, dan kerjakan setiap proses dengan sungguh-sungguh agar hasilnya bermakna.”
+            </blockquote>
+            <div class="motto-tags">
+              <span class="tag" data-i18n="tag_1">Teknik Komputer dan Jaringan</span>
+              <span class="tag" data-i18n="tag_2">Belajar Web</span>
+              <span class="tag" data-i18n="tag_3">Semangat Berkembang</span>
+            </div>
+          </aside>
         </div>
-        <div class="info-card">
-          <p class="card-label">[ user_info ]</p>
-          <div class="info-row"><span data-i18n="info_name">Nama</span><strong>Alfarizqi Himam Harakan</strong></div>
-          <div class="info-row"><span data-i18n="info_education">Pendidikan</span><strong>SMK · XII TKJ</strong></div>
-          <div class="info-row"><span data-i18n="info_location">Lokasi</span><strong>Indonesia</strong></div>
-          <div class="info-row"><span data-i18n="info_status">Status</span><strong class="green-text" data-i18n="info_status_value">Terus belajar</strong></div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section content-section" id="experience">
-      <div class="section-heading"><span class="section-index">02</span><div><p class="eyebrow" data-i18n="experience_eyebrow">BACKGROUND</p><h2 data-i18n="experience_title">Pendidikan & pengalaman<span class="accent">.</span></h2></div></div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-date">CURRENT</div>
-          <div class="timeline-content"><h3 data-i18n="school_title">Sekolah Menengah Kejuruan</h3><p class="subheading">Teknik Komputer dan Jaringan (TKJ)</p><p data-i18n="school_desc">Mempelajari dasar komputer, jaringan, sistem operasi, dan administrasi perangkat.</p></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">PKL</div>
-          <div class="timeline-content"><h3>Institut Widya Pratama</h3><p class="subheading" data-i18n="internship_sub">Praktik Kerja Lapangan</p><p data-i18n="internship_desc">Mengembangkan Assetra, aplikasi manajemen aset laboratorium berbasis Rust, Dioxus, dan SQLite. Fitur utamanya mencakup pengelolaan data aset dan ringkasan analitik.</p></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-date">COMMUNITY</div>
-          <div class="timeline-content"><h3 data-i18n="community_title">Komunitas & kegiatan</h3><p class="subheading">Linux · Developer · Cybersecurity</p><p data-i18n="community_desc">Belajar mandiri melalui eksplorasi Linux, pengembangan perangkat lunak, dan komunitas teknologi. Pengalaman kegiatan sekolah: PKS, Web Design, dan Hizbul Wathan.</p></div>
-        </article>
+        <div class="quick-strip" aria-label="Ringkasan Profil">
+          <div class="quick-item">
+            <span class="quick-label" data-i18n="quick_1_label">Jurusan</span>
+            <span class="quick-value" data-i18n="quick_1_val">XII TKJ (Teknik Komputer dan Jaringan)</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label" data-i18n="quick_2_label">Sekolah</span>
+            <span class="quick-value" data-i18n="quick_2_val">SMK Ma'arif NU Tirto</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label" data-i18n="quick_3_label">Domisili</span>
+            <span class="quick-value" data-i18n="quick_3_val">Kabupaten Pekalongan, Jawa Tengah</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section content-section" id="interests">
-      <div class="section-heading"><span class="section-index">03</span><div><p class="eyebrow" data-i18n="interests_eyebrow">WHAT I EXPLORE</p><h2 data-i18n="interests_title">Minat & fokus<span class="accent">.</span></h2></div></div>
-      <div class="interest-grid">
-        <article class="interest-card"><span class="interest-icon">⌘</span><h3>Linux & Open Source</h3><p data-i18n="interest_linux">Eksplorasi Linux, lingkungan desktop, command line, dan ekosistem perangkat lunak terbuka.</p></article>
-        <article class="interest-card"><span class="interest-icon">🦀</span><h3>Rust Development</h3><p data-i18n="interest_rust">Membangun aplikasi sistem dan perangkat lunak yang efisien dengan Rust.</p></article>
-        <article class="interest-card"><span class="interest-icon">⌁</span><h3>Cybersecurity</h3><p data-i18n="interest_security">Tertarik pada keamanan sistem, OSINT yang bertanggung jawab, dan pendekatan Purple Team.</p></article>
-        <article class="interest-card"><span class="interest-icon">▤</span><h3>System Design</h3><p data-i18n="interest_system">Memahami arsitektur sistem, manajemen layanan, terminal, dan konsep sistem operasi.</p></article>
-      </div>
-    </section>
-
-    <section class="section content-section" id="projects">
-      <div class="section-heading"><span class="section-index">04</span><div><p class="eyebrow" data-i18n="projects_eyebrow">SELECTED WORK</p><h2 data-i18n="projects_title">Proyek pilihan<span class="accent">.</span></h2></div></div>
-      <p class="section-intro" data-i18n="projects_intro">Beberapa eksperimen dan proyek pengembangan yang sedang atau pernah saya kerjakan.</p>
-      <div class="project-grid">
-        <article class="project-card featured">
-          <div class="project-top"><span class="project-type">SHELL / RUST</span><span class="project-number">01</span></div>
-          <h3>Crush</h3><p data-i18n="project_crush">Shell command-line berbasis Rust yang dirancang ringan, cepat, dan modern sebagai eksplorasi alternatif shell sehari-hari.</p>
-          <div class="tags"><span>Rust</span><span>CLI</span><span>Linux</span></div>
-          <a href="https://github.com/alfarizqi-test/crush" target="_blank" rel="noopener noreferrer" class="project-link">GitHub repository ↗</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">TERMINAL / WAYLAND</span><span class="project-number">02</span></div>
-          <h3>Cupid</h3><p data-i18n="project_cupid">Eksperimen terminal emulator native Wayland berbasis Rust dengan fokus pada startup cepat dan penggunaan memori rendah.</p>
-          <div class="tags"><span>Rust</span><span>Wayland</span><span>OpenGL ES</span></div>
-          <span class="project-state" data-i18n="state_experiment">Eksperimen aktif</span>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">Runtime / JavaSript</span><span class="project-number">03</span></div>
-          <h3>Eros</h3><p data-i18n="project_eros">JavaScript runtime berbasis Rust dengan fokus pada eksekusi ringan, startup cepat, dan arsitektur modular.</p>
-          <div class="tags"><span>Rust</span><span>JavaScript</span><span>Runtime</span></div>
-          <span class="project-state" data-i18n="state_concept">Eksperimen Aktif</span>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">SERVICE MANAGER</span><span class="project-number">04</span></div>
-          <h3>Honey</h3><p data-i18n="project_honey">Rencana service manager berbasis Rust sebagai eksplorasi pengelolaan layanan sistem.</p>
-          <div class="tags"><span>Rust</span><span>Linux</span><span>System</span></div>
-          <span class="project-state" data-i18n="state_planned">Direncanakan</span>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">OS CONCEPT</span><span class="project-number">05</span></div>
-          <h3>Aphrodite</h3><p data-i18n="project_aphrodite">Konsep sistem operasi berbasis Rust dengan gagasan init system dan mekanisme rollback.</p>
-          <div class="tags"><span>Rust</span><span>OS Design</span><span>Research</span></div>
-          <span class="project-state" data-i18n="state_concept">Pengembangan konsep</span>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">WEB APP / PKL</span><span class="project-number">06</span></div>
-          <h3>Assetra</h3><p data-i18n="project_assetra">Aplikasi manajemen aset laboratorium untuk pencatatan data aset dan penyajian ringkasan analitik.</p>
-          <div class="tags"><span>Rust</span><span>Dioxus</span><span>SQLite</span></div>
-          <span class="project-state" data-i18n="state_completed">Proyek PKL</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section content-section" id="skills">
-      <div class="section-heading"><span class="section-index">05</span><div><p class="eyebrow" data-i18n="skills_eyebrow">TOOLKIT</p><h2 data-i18n="skills_title">Keahlian & teknologi<span class="accent">.</span></h2></div></div>
-      <div class="skills-layout">
-        <div><h3 class="small-heading" data-i18n="skills_languages">Bahasa & pengembangan</h3><div class="skill-list"><span>Rust</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span></div></div>
-        <div><h3 class="small-heading" data-i18n="skills_environment">Sistem & lingkungan</h3><div class="skill-list"><span>Arch Linux</span><span>Git</span><span>SQLite</span><span>Dioxus</span><span>Wayland</span><span>Networking</span></div></div>
-      </div>
-      <p class="note" data-i18n="skills_note">Catatan: daftar ini menggambarkan teknologi yang pernah dipelajari atau digunakan dalam proyek, bukan klaim tingkat kemahiran profesional.</p>
-    </section>
-
-    <section class="section content-section contact-section" id="contact">
-      <div class="section-heading"><span class="section-index">06</span><div><p class="eyebrow" data-i18n="contact_eyebrow">GET IN TOUCH</p><h2 data-i18n="contact_title">Mari terhubung<span class="accent">.</span></h2></div></div>
-      <div class="contact-terminal">
-        <p><span class="green">guest@portfolio</span>:<span class="accent">~</span>$ <span data-i18n="contact_command">./connect.sh</span></p>
-        <p class="contact-message" data-i18n="contact_desc">Terbuka untuk diskusi teknologi, kolaborasi proyek, dan berbagi pengetahuan.</p>
-        <div class="contact-links">
-          <a href="https://github.com/alfarizqi-test" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="mailto:alfarizqi.stura@gmail.com">Email ↗</a>
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="about_kicker">Profil Singkat</div>
+          <h2 class="section-title" data-i18n="about_title">Biodata Lengkap</h2>
+          <p class="section-subtitle" data-i18n="about_subtitle">Informasi dasar mengenai identitas, pendidikan, dan domisili.</p>
         </div>
-        <p class="muted small" data-i18n="contact_edit">Terima Kasih.</p>
+
+        <div class="about-grid">
+          <div class="info-card">
+            <div class="info-row">
+              <span data-i18n="label_name">Nama Lengkap</span>
+              <strong data-i18n="val_name">Dwi Nawang Wulan</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_nickname">Nama Panggilan</span>
+              <strong data-i18n="val_nickname">Nalan</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_birth">Tempat, Tanggal Lahir</span>
+              <strong data-i18n="val_birth">Pekalongan, 19 Juli 2008</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_gender">Jenis Kelamin</span>
+              <strong data-i18n="val_gender">Perempuan</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_school">Sekolah</span>
+              <strong data-i18n="val_school">SMK Ma'arif NU Tirto</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_class">Kelas dan Jurusan</span>
+              <strong data-i18n="val_class">XII TKJ</strong>
+            </div>
+            <div class="info-row">
+              <span data-i18n="label_address">Alamat</span>
+              <strong data-i18n="val_address">Ds. Jeruksari, Kec. Tirto, Kab. Pekalongan</strong>
+            </div>
+          </div>
+
+          <div class="story-box">
+            <p data-i18n="story_p1">
+              Saya Dwi Nawang Wulan, biasa dipanggil Nalan. Saat ini saya menempuh pendidikan di kelas XII jurusan Teknik Komputer dan Jaringan di SMK Ma'arif NU Tirto, Kabupaten Pekalongan.
+            </p>
+            <p data-i18n="story_p2">
+              Melalui halaman portofolio sederhana ini, saya merangkum latar belakang pendidikan, ketertarikan di bidang teknologi dan kreativitas, serta kanal kontak yang dapat dihubungi untuk keperluan tugas maupun komunikasi lainnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="edu_kicker">Riwayat Sekolah</div>
+          <h2 class="section-title" data-i18n="edu_title">Jenjang Pendidikan</h2>
+          <p class="section-subtitle" data-i18n="edu_subtitle">Perjalanan pendidikan formal dari sekolah dasar hingga sekolah menengah kejuruan.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="edu-card">
+            <div>
+              <span class="edu-year" data-i18n="edu1_year">2014 – 2020</span>
+              <h3 data-i18n="edu1_title">SD Negeri 02 Jeruksari</h3>
+            </div>
+            <p data-i18n="edu1_desc">Menyelesaikan pendidikan dasar di Desa Jeruksari, Kecamatan Tirto, Kabupaten Pekalongan.</p>
+          </article>
+
+          <article class="edu-card">
+            <div>
+              <span class="edu-year" data-i18n="edu2_year">2020 – 2023</span>
+              <h3 data-i18n="edu2_title">SMP Negeri 02 Tirto</h3>
+            </div>
+            <p data-i18n="edu2_desc">Melanjutkan pendidikan menengah pertama dan mulai mengenal berbagai kegiatan belajar kolaboratif.</p>
+          </article>
+
+          <article class="edu-card">
+            <div>
+              <span class="edu-year" data-i18n="edu3_year">2023 – Sekarang</span>
+              <h3 data-i18n="edu3_title">SMK Ma'arif NU Tirto</h3>
+            </div>
+            <p data-i18n="edu3_desc">Siswa kelas XII jurusan Teknik Komputer dan Jaringan (TKJ) dengan fokus pada dasar jaringan, perangkat, dan teknologi digital.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="hobby_kicker">Keseharian</div>
+          <h2 class="section-title" data-i18n="hobby_title">Hobi dan Minat</h2>
+          <p class="section-subtitle" data-i18n="hobby_subtitle">Aktivitas yang sering dilakukan di waktu luang untuk menjaga keseimbangan dan ide baru.</p>
+        </div>
+
+        <div class="hobbies-grid">
+          <article class="hobby-card">
+            <div class="hobby-visual hobby-visual--warm" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2.5"></rect>
+                <path d="M8 20h8"></path>
+                <path d="M12 18v2"></path>
+                <path d="M8.5 9.5L11 11.5L8.5 13.5"></path>
+                <path d="M13 13.5h3"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="hobby1_title">Teknologi dan Web</h3>
+            <p data-i18n="hobby1_desc">Tertarik mempelajari cara kerja jaringan komputer, konfigurasi dasar, serta menyusun tampilan halaman web sederhana.</p>
+          </article>
+
+          <article class="hobby-card">
+            <div class="hobby-visual hobby-visual--sage" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 4h11a2 2 0 0 1 2 2v14l-3-2-3 2-3-2-4 2V6a2 2 0 0 1 0-2z"></path>
+                <path d="M8 8h6"></path>
+                <path d="M8 12h5"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="hobby2_title">Menulis dan Catatan</h3>
+            <p data-i18n="hobby2_desc">Senang merapikan catatan pelajaran, ide tugas, dan refleksi harian agar lebih terstruktur dan mudah dipahami.</p>
+          </article>
+
+          <article class="hobby-card">
+            <div class="hobby-visual hobby-visual--sand" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="7"></circle>
+                <polygon points="10.5 9.5 15 12 10.5 14.5 10.5 9.5"></polygon>
+                <circle cx="19" cy="5" r="1.5"></circle>
+              </svg>
+            </div>
+            <h3 data-i18n="hobby3_title">Musik dan Eksplorasi</h3>
+            <p data-i18n="hobby3_desc">Mendengarkan musik saat belajar atau bersantai serta mencari inspirasi visual yang bersih dan menenangkan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="section-kicker" data-i18n="contact_kicker">Terhubung</div>
+            <h2 class="section-title" data-i18n="contact_title">Kontak Aktif</h2>
+            <p class="section-subtitle" data-i18n="contact_subtitle">
+              Silakan hubungi melalui email atau Instagram maupun kirim pesan singkat lewat formulir di samping.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:dwinawangwulan51@gmail.com" class="contact-item">
+                <strong>dwinawangwulan51@gmail.com</strong>
+                <span data-i18n="contact_email_label">Email Utama</span>
+              </a>
+              <a href="https://instagram.com/nalan_176" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <strong>@nalan_176</strong>
+                <span data-i18n="contact_ig_label">Instagram</span>
+              </a>
+            </div>
+
+            <div class="contact-action-row">
+              <button type="button" id="copyEmailBtn" class="btn btn-secondary" data-i18n="copy_email_btn">Salin Alamat Email</button>
+            </div>
+          </div>
+
+          <form class="form-card" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName" data-i18n="form_name_label">Nama Anda</label>
+              <input id="senderName" type="text" data-i18n-placeholder="form_name_placeholder" placeholder="Masukkan nama" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" data-i18n="form_email_label">Email Anda</label>
+              <input id="senderEmail" type="email" data-i18n-placeholder="form_email_placeholder" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage" data-i18n="form_msg_label">Pesan</label>
+              <textarea id="senderMessage" rows="4" data-i18n-placeholder="form_msg_placeholder" placeholder="Tulis pesan untuk Nalan..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" data-i18n="form_submit">Kirim Pesan</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <span>© <span id="year"></span> Alfarizqi Himam Harakan</span>
-    <span data-i18n="footer_text">Dibuat dengan HTML, CSS, dan JavaScript.</span>
-    <a href="#home">back_to_top ↑</a>
+  <footer>
+    <div class="container">
+      <p data-i18n="footer_text">© 2026 Dwi Nawang Wulan (Nalan). Dibuat untuk keperluan tugas portofolio.</p>
+    </div>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
